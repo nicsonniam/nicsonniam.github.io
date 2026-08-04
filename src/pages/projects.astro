@@ -27,6 +27,19 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 
       <HighlightCard
         alignment="left"
+        title="SiamBubu"
+        description="A mobile-first progressive web app built with Next.js for learning conversational Thai. Vocabulary, categories, and practice screens stay available offline through IndexedDB, with a service worker that caches the app for use without a connection."
+        description2="Includes a word of the day, spoken dates, and category guides for greetings, food, and directions. Vocabulary ships as versioned packs that copy into local storage on the next launch, with a bundled fallback when the Neon Postgres source cannot be reached."
+        stack="TypeScript,React,Next.js,Tailwind CSS,IndexedDB,Dexie,Serwist,Neon"
+        status={{
+          color: "bg-yellow-100 text-yellow-800",
+          copy: "In Progress",
+          symbol: "⚠︎",
+        }}
+      />
+
+      <HighlightCard
+        alignment="left"
         title="Park My Ride SG"
         link="https://www.parkmyridesg.com/"
         description="A full-stack web application built with Next.js and MongoDB to help riders locate motorcycle parking across Singapore. The system aggregates both public and crowdsourced data to provide a more complete and up-to-date view of parking availability."
